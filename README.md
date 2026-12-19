@@ -1,5 +1,8 @@
 # CRUD-Book-Management-System
 # Exercise: Django MVT – CRUD Operations
+# Title: Book Management System
+## Register No:26018196
+## Date:05-12-26
 
 **Title:** Book Management System
 
@@ -27,6 +30,26 @@ Create a `Book` model with the following fields:
 6. Implement the Delete operation to remove a book record.
 7. Configure URL routing and create the required HTML templates.
 8. Test all CRUD operations in the browser.
+ ## Source Code:
+
+ ```python
+from django.db import models
+
+
+class Book(models.Model):
+    title = models.CharField(max_length=200)
+    author = models.CharField(max_length=200)
+    price = models.IntegerField()
+
+    def __str__(self):
+        return self.title
+```
+## Output:
+<img width="1253" height="567" alt="crud  12345" src="https://github.com/user-attachments/assets/d949bad7-c6e1-4982-9354-2775ea15243a" />
+<img width="1257" height="516" alt="crud 1234" src="https://github.com/user-attachments/assets/21d506a8-afbe-4db5-8d56-0399d5fd4df9" />
+<img width="1235" height="475" alt="crud 1234567" src="https://github.com/user-attachments/assets/8d85aea7-c56d-4210-8e5d-fb2338540b1b" />
+<img width="1231" height="552" alt="crud 123456" src="https://github.com/user-attachments/assets/65884057-e6a2-4e01-85f0-f850ad272ae1" />
+
 
 **Expected Result:**
 
